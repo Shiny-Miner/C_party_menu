@@ -3,6 +3,12 @@ This is a C written custom party menu code made by me. Please Credit only me: *S
 It is inspired by an RPG Maker XP game I played which I forgot...
 - Uses alpha blending and affine animations!!!
 
+
+
+https://github.com/user-attachments/assets/654782f4-9f9c-49bf-850f-8d373893fc3c
+
+
+
 ## Build Instructions
 
 Build the same as the CFRU:  `python scripts/make.py`
